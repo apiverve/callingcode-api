@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/callingcode?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - The 2 letter ISO code for the country (e.g. FR) [minLength: 2, maxLength: 2]
+/// * [country] (required) - The country: a 2 or 3 letter ISO code (e.g. FR or FRA; UK is read as GB), an IOC code (e.g. GER) or an English name (e.g. France) [minLength: 2, maxLength: 60]
 /// * [dialing] - Include the dialing block: the international prefix, and (paid plans) the national prefix, regions sharing the calling code, valid number lengths and example numbers
 class CallingcodeClient {
   final String apiKey;
@@ -58,7 +58,7 @@ class CallingcodeClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 2),
+    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 60),
     'dialing': ValidationRule(type: 'boolean', required: false),
   };
 
