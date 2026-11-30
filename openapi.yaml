@@ -34,7 +34,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The 2 letter ISO code for the country (e.g. FR)
+          description: >-
+            The country: a 2 or 3 letter ISO code (e.g. FR or FRA; UK is read as
+            GB), an IOC code (e.g. GER) or an English name (e.g. France)
           example: FR
         - name: dialing
           in: query
