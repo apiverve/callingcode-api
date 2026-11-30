@@ -11,7 +11,7 @@ namespace APIVerve.API.CountryCallingCode
     public class CountryCallingCodeQueryOptions
     {
         /// <summary>
-        /// The 2 letter ISO code for the country (e.g. FR)
+        /// The country: a 2 or 3 letter ISO code (e.g. FR or FRA; UK is read as GB), an IOC code (e.g. GER) or an English name (e.g. France)
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
